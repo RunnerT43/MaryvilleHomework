@@ -1,0 +1,44 @@
+---
+title: "HW8 Taylor Mason"
+author: "Taylor Mason"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+A Final quick rundown of what was learned from every assignment!
+Thank you again for a great semester! :)
+
+Week 1: Model Performance
+This week acted as a cornerstone to my knowledge based regarding predictive analytics, where my understanding of what measures are used, like RMSE, to determine a well-fit model. I find the ability to test all variables for importance, and being able to say that a variable/predictor is statistically different than 0 to be a fascinating thing, and very much helpful in our world of numbers.
+
+
+Week 2: EDA
+This week had me cementing in my understanding of data analysis, and really testing on what I actually knew. I was happy to find that my understanding of EDA was fairly solid, and only needed a couple tweaks here or there on concepts I mentally messed up.
+
+
+Week 3:Linear Regression
+The most basic of models, in my opinion, I enjoyed the chance to revitalize my understanding of building a model as well as testing it. I learned even more about the measures we use to make sure a model is well-built, and doesn't just seem ok at face value
+
+
+Week 4:Logistic Regression
+For no particular reason, I have loved to work with logistic regression given the log function, as the ability to transform a variable from very large to manageable has fascinated me. I enjoyed learning that we use this to make predictive capabilities enhanced, while still being able to derive variable impact on the models.
+
+
+Week 5:GLM in Business Setting
+This was a concept that built upon many knowledge bases I already had, given my history of actuarial exams. It was nice to learn more about the implementation of  probability functions as predictive engines for distributions. Though I am still lockingi in my understanding of link functions and the equation, this course has only served to help!
+
+
+Week 6:Boosting with Bikes
+Boosting was something I learned previously, but didn't have a hard knowledge base of. It was nice to get more backstory to how it works, and why we do it. It was also nice to actually get physical practice of how to do it in R, as my past studies were all mutliple choice concept tests.
+
+
+
+Week 7: Clustering Techniquest with Credit Cards
+I enhanced my understanding of clustering and why we do it. It was nice to have a baseline understanding from my previous studies, but the work done in this class put the knowledge into practice!
+
+
+Week 8: Github Introduction
+I learned some of the basic commands within GitHub which seemse helpful for any coding I intend to do within there. Furthermore, I formally made an account, and though I may not use it too much now, it is good to familiarize myself with the setup.
+
+
+Have a Happy Holidays and Good New year
